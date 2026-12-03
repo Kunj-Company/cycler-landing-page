@@ -2,6 +2,25 @@
 
 Notable changes to the Cycler landing page. Versions use the `0.1.N` format.
 
+## 0.1.11
+
+### Added
+- `scripts/build-sitemap.py` writes `sitemap.xml` from the pages: `lastmod` from each page's
+  `dateModified`, image entries for the home page screenshots, no `changefreq` or `priority`.
+  CI checks it, and fails if a visible "Updated" date disagrees with `dateModified`.
+- Markdown copies of every content and legal page (`page.md`), written by
+  `scripts/build-markdown.py` and checked in CI. Pages link them with
+  `rel="alternate" type="text/markdown"`; `Accept: text/markdown` requests get them (the home page
+  gets `llms-full.txt`); they are `noindex`.
+- `Article` JSON-LD on the five guide and country pages; visible breadcrumbs matching the
+  `BreadcrumbList` on content and legal pages; a 192 px icon on every page; `WebSite`
+  `alternateName`s.
+- `/cycling-app-india` and `/where-cycler-works` redirect to their `.html` pages.
+
+### Changed
+- The home title leads with the search term: "Free, open-source cycling app for Android | Cycler".
+- Breadcrumbs "Guide" renamed to "Plan a loop" and "Riding offline".
+
 ## 0.1.10
 
 ### Added

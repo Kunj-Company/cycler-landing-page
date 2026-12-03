@@ -98,6 +98,12 @@ What is in place:
   be near-duplicates. No `hreflang`: the India page is its own topic, not a regional copy of the
   home page. Re-check the linked organisations yearly.
 
+- **Search result display.** The home title leads with the search term ("Free, open-source
+  cycling app for Android | Cycler"). `WebSite` has `alternateName`s so Google shows the site
+  name. Every page links a 192 px icon (Google's favicon needs a multiple of 48 px). The five guide
+  and country pages have an `Article` with an image, author and publisher. Content and legal pages
+  show a breadcrumb trail that matches their `BreadcrumbList`.
+
 No ratings or reviews are marked up, because the app has none to cite.
 
 The comparison page only states points about Strava, Komoot and OsmAnd that are stable and
@@ -155,6 +161,29 @@ and the `lastmod` dates in `sitemap.xml` together.
 - **Fallback.** With reduced motion turned on, or if GSAP does not load, every section is visible
   and static. The scroll-ride itself needs no library.
 - **Type.** Bricolage Grotesque and Hanken Grotesk (OFL), self-hosted in `fonts/` (variable, latin and latin-ext) with `css/fonts.css`; the two latin files are preloaded. The weight axis is cut to what the site uses: Bricolage 700-800 for headings, Hanken 400-700 for text (the `-w700-800` and `-w400-700` in the file names). A new weight outside those ranges needs the files cut again from the Google Fonts originals with fontTools' `varLib.instancer`, under a new file name.
+
+## Generated files
+
+Three scripts keep generated files in step with the pages. Run them after changing a page, CSS
+or JS, and commit what they change. The **Check** workflow runs each with `--check` and fails if
+anything is stale.
+
+```sh
+python3 scripts/stamp-assets.py    # ?v= stamps on CSS and JS links
+python3 scripts/build-markdown.py  # page.md copies for AI assistants
+python3 scripts/build-sitemap.py   # sitemap.xml
+```
+
+- **Sitemap.** `sitemap.xml` is written from the pages: every page without `noindex`, its
+  `<lastmod>` taken from the page's JSON-LD `dateModified`, and the screenshots on the home page as
+  image entries. There is no `changefreq` or `priority`, because Google ignores both. To mark a
+  page as changed, update its `dateModified` and its visible "Updated" date together; the check
+  fails if they disagree.
+- **Markdown copies.** Each content and legal page has `page.md` beside it, made from its
+  `<main>`, linked with `<link rel="alternate" type="text/markdown">`. A request for a page with
+  `Accept: text/markdown` gets the copy (the home page gets `llms-full.txt`), and HTML pages send
+  `Vary: Accept`. The copies are served with `X-Robots-Tag: noindex`, so search engines rank the
+  HTML pages, not the copies.
 
 ## Asset stamps
 

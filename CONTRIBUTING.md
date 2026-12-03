@@ -30,9 +30,11 @@ Open <http://localhost:8000> and check your change at a desktop width and at abo
   turned on and with GSAP blocked. Animate `transform` and `opacity`, not layout.
 - **The route line depends on layout.** It is built from element offsets, so do not animate the
   size or position of `.lane`, `.ch-in` or `.stone` containers with anything but transforms.
-- **Stamp CSS and JS.** After editing anything in `css/` or `js/`, run
-  `python3 scripts/stamp-assets.py` and commit the updated pages. Stamped files are cached for a
-  year; CI fails on a stale stamp.
+- **Run the generators.** After changing a page, CSS or JS, run `python3 scripts/stamp-assets.py`,
+  `python3 scripts/build-markdown.py` and `python3 scripts/build-sitemap.py`, and commit what they
+  change. CI fails on stale stamps, Markdown copies or sitemap.
+- **Dates move together.** When a page's content changes, update its JSON-LD `dateModified` and its
+  visible "Updated" date to the same day. The sitemap's `lastmod` is taken from them.
 - **No inline styles.** The CSP blocks `style=""` attributes and `<style>` blocks. Put one-off
   styles in a `u-*` class at the end of `css/styles.css`. Setting `element.style` from a script is
   fine.
