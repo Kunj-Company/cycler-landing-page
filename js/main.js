@@ -393,12 +393,13 @@ var introDone=false,hero=$('.hero'),stage=$('.hero-stage'),rig=$('.phone-rig'),p
 function offTo(el,stop){var x=0,y=0;while(el&&el!==stop){x+=el.offsetLeft;y+=el.offsetTop;el=el.offsetParent}return [x,y]}
 function mk(c){var e=document.createElement('span');e.className=c;return e}
 /* headline into words > masks > letters. The underline moves into its word's wrapper */
-var HS=(function(){var u=$('.hl-u',h1),hl=$('.hl',h1),hlWord=hl?hl.textContent.trim():'',label=h1.textContent.replace(/\s+/g,' ').trim(),chars=[],inners=[],outs=[];
-  h1.setAttribute('aria-label',label);h1.textContent='';
+/* only the big line (.h1-main) is split; the small kicker above it stays plain text */
+var HS=(function(){var hm=$('.h1-main',h1)||h1,u=$('.hl-u',hm),hl=$('.hl',hm),hlWord=hl?hl.textContent.trim():'',label=hm.textContent.replace(/\s+/g,' ').trim(),chars=[],inners=[],outs=[];
+  h1.setAttribute('aria-label',h1.textContent.replace(/\s+/g,' ').trim());hm.textContent='';
   label.split(' ').forEach(function(w,i,a){var o=mk('hw'),m=mk('w'),n=mk('wi');o.setAttribute('aria-hidden','true');
     w.split('').forEach(function(ch){var c=mk('c');c.textContent=ch;n.appendChild(c);chars.push(c)});
     m.appendChild(n);o.appendChild(m);if(u&&w===hlWord){o.classList.add('hl');o.appendChild(u)}
-    h1.appendChild(o);if(i<a.length-1)h1.appendChild(document.createTextNode(' '));inners.push(n);outs.push(o)});
+    hm.appendChild(o);if(i<a.length-1)hm.appendChild(document.createTextNode(' '));inners.push(n);outs.push(o)});
   return {chars:chars,inners:inners,outs:outs}})();
 gsap.set(rig,{rotationY:-18,rotationX:7,rotation:3});
 

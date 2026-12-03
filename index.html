@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cycler: a free, open-source cycling app for Android</title>
-<meta name="description" content="Cycler is a free, open-source cycling app for Android. Record rides with the screen off, plan routes and loops, and keep every ride on your phone. No account, no ads. Anonymous usage stats you can turn off.">
+<meta name="description" content="Free, open-source cycling app for Android. Record rides with the screen off, plan routes and loops, keep every ride on your phone. No account, no ads.">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <meta name="author" content="Abhiram N J">
 <link rel="author" href="https://abhiramnj.com">
@@ -17,7 +17,7 @@
 <meta property="og:site_name" content="Cycler">
 <meta property="og:locale" content="en_IN">
 <meta property="og:title" content="Cycler: a free, open-source cycling app for Android">
-<meta property="og:description" content="Cycler is a free, open-source cycling app for Android. Record rides with the screen off, plan routes and loops, and keep every ride on your phone. No account, no ads. Anonymous usage stats you can turn off.">
+<meta property="og:description" content="Free, open-source cycling app for Android. Record rides with the screen off, plan routes and loops, keep every ride on your phone. No account, no ads.">
 <meta property="og:image" content="https://cycler.kunj.company/img/og.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -25,7 +25,7 @@
 <meta property="og:image:alt" content="The Cycler website: a map with a recorded cycling loop and the line Every ride, kept on your phone.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Cycler: a free, open-source cycling app for Android">
-<meta name="twitter:description" content="Cycler is a free, open-source cycling app for Android. Record rides with the screen off, plan routes and loops, and keep every ride on your phone. No account, no ads. Anonymous usage stats you can turn off.">
+<meta name="twitter:description" content="Free, open-source cycling app for Android. Record rides with the screen off, plan routes and loops, keep every ride on your phone. No account, no ads.">
 <meta name="twitter:image" content="https://cycler.kunj.company/img/og.jpg">
 <meta name="twitter:image:alt" content="The Cycler website: a map with a recorded cycling loop and the line Every ride, kept on your phone.">
 <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
@@ -62,7 +62,7 @@
    "publisher": {
     "@id": "https://cycler.kunj.company/#org"
    },
-   "dateModified": "2026-11-27"
+   "dateModified": "2026-12-03"
   },
   {
    "@type": "Organization",
@@ -79,7 +79,16 @@
    "@type": "Person",
    "@id": "https://cycler.kunj.company/#author",
    "name": "Abhiram N J",
-   "url": "https://abhiramnj.com"
+   "url": "https://abhiramnj.com",
+   "jobTitle": "Developer and Creator",
+   "worksFor": {
+    "@id": "https://cycler.kunj.company/#org"
+   },
+   "sameAs": [
+    "https://github.com/twilighty-abhi",
+    "https://www.linkedin.com/in/abhiram-n-j",
+    "https://x.com/TwilightyAbhi"
+   ]
   },
   {
    "@type": [
@@ -143,7 +152,7 @@
     "Offline maps",
     "Backup and restore"
    ],
-   "dateModified": "2026-11-27",
+   "dateModified": "2026-12-03",
    "fileFormat": "application/vnd.android.package-archive",
    "keywords": "cycling app, bike ride tracker, GPS ride recorder, route planner, loop planner, Android, open source, no account, offline maps, FIT export, GPX"
   },
@@ -265,10 +274,18 @@
     },
     {
      "@type": "Question",
+     "name": "How is Cycler different from Strava or Komoot?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Strava and Komoot are built around an account: your rides are kept on their servers, there is a social feed, and some features sit behind a paid plan. Cycler has no account, keeps every ride on your phone, has no paid plan and is open source. It has no social feed; you share a ride as a card or a flyover video instead, and you can export any ride as FIT, TCX or GPX to upload it elsewhere."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "Does Cycler track me?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Not in the sense of following you. Once a week Cycler sends an anonymous summary of the previous week to a server it runs. It holds a random stats ID made on your phone, the app version, the week, the days you opened the app, rides started, finished and discarded, total distance, and how many times each feature was used. A second report has no ID and cannot be linked to the first. It gives the general area where rides started and ended, as a grid cell of about 10 km, with the number of rides and km per cell. Cycler never sends your exact location, routes or GPS tracks, place names or search text, ride names, notes or photos, speed, heart rate or Health Connect data, Android or advertising ID, device model, exact times or IP address. It is on by default. You can turn it off anytime in Settings, Privacy, and then nothing is counted or sent."
+      "text": "No, not in the sense of following you. Once a week Cycler sends an anonymous summary of the previous week to a server it runs. It holds a random stats ID made on your phone, the app version, the week, the days you opened the app, rides started, finished and discarded, total distance, and how many times each feature was used. A second report has no ID and cannot be linked to the first. It gives the general area where rides started and ended, as a grid cell of about 10 km, with the number of rides and km per cell. Cycler never sends your exact location, routes or GPS tracks, place names or search text, ride names, notes or photos, speed, heart rate or Health Connect data, Android or advertising ID, device model, exact times or IP address. It is on by default. You can turn it off anytime in Settings, Privacy, and then nothing is counted or sent."
      }
     }
    ]
@@ -358,7 +375,7 @@
     <div class="hero-night"></div>
     <div class="wrap hero-in">
       <div class="hero-copy">
-        <h1>Every ride, kept on your <span class="hl">phone.<svg class="hl-u" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 15C34 5 62 21 98 12S168 4 206 13s62 6 90-5"/></svg></span></h1>
+        <h1><span class="h1-kicker">Cycler, the free, open-source cycling app for Android</span> <span class="h1-main">Every ride, kept on your <span class="hl">phone.<svg class="hl-u" viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 15C34 5 62 21 98 12S168 4 206 13s62 6 90-5"/></svg></span></span></h1>
         <div class="hero-sub">
           <p>Cycler is a personal cycling app for Android. Record rides with the screen off, plan routes and loops, and look back on every ride.</p>
           <ul class="hero-facts" aria-label="What Cycler leaves out">
@@ -737,23 +754,23 @@
       </div>
     <div class="cards" id="cards" aria-live="polite">
         <div class="sc s1 on"><svg class="loop" viewBox="0 0 200 160"><use href="#loop"/></svg>
-          <h3 class="js-title">Thattekad at sunrise</h3><div class="d" data-r="date">Wed 25 Nov 2026</div>
+          <p class="t js-title">Thattekad at sunrise</p><div class="d" data-r="date">Wed 25 Nov 2026</div>
           <div class="grid2 num"><div><span class="label">Distance</span><b><span data-r="km">30.3</span><small>km</small></b></div><div><span class="label">Moving time</span><b><span data-r="movC">1:47</span><small>h</small></b></div><div><span class="label">Climb</span><b><span data-r="climb">249</span><small>m</small></b></div><div><span class="label">Avg speed</span><b><span data-r="avg">17.1</span><small>km/h</small></b></div></div>
           <div class="mk">Cycler</div></div>
         <div class="sc s2"><svg class="loop" viewBox="0 0 200 160" style="color:#E5484D"><use href="#loop"/></svg>
-          <div class="inner"><h3 class="js-title">Thattekad at sunrise</h3><div class="d" data-r="date">Wed 25 Nov 2026</div>
+          <div class="inner"><p class="t js-title">Thattekad at sunrise</p><div class="d" data-r="date">Wed 25 Nov 2026</div>
           <div class="grid2 num"><div><span class="label">Distance</span><b><span data-r="km">30.3</span><small>km</small></b></div><div><span class="label">Moving time</span><b><span data-r="movC">1:47</span><small>h</small></b></div><div><span class="label">Climb</span><b><span data-r="climb">249</span><small>m</small></b></div><div><span class="label">Avg speed</span><b><span data-r="avg">17.1</span><small>km/h</small></b></div></div>
           <div class="mk">Cycler</div></div></div>
         <div class="sc s3"><svg class="loop" viewBox="0 0 200 160"><use href="#loop"/></svg>
-          <h3 class="js-title">Thattekad at sunrise</h3><div class="d" data-r="date">Wed 25 Nov 2026</div>
+          <p class="t js-title">Thattekad at sunrise</p><div class="d" data-r="date">Wed 25 Nov 2026</div>
           <div class="grid2 num"><div><span class="label">Distance</span><b><span data-r="km">30.3</span><small>km</small></b></div><div><span class="label">Moving time</span><b><span data-r="movC">1:47</span><small>h</small></b></div><div><span class="label">Climb</span><b><span data-r="climb">249</span><small>m</small></b></div><div><span class="label">Avg speed</span><b><span data-r="avg">17.1</span><small>km/h</small></b></div></div>
           <div class="mk">Cycler</div></div>
         <div class="sc s4"><svg class="prof" viewBox="0 0 400 150" preserveAspectRatio="none"><path class="js-prof" fill="#2563EB" opacity=".85"/></svg><svg class="loop" viewBox="0 0 200 160" style="color:#E5484D"><use href="#loop"/></svg>
-          <h3 class="js-title">Thattekad at sunrise</h3><div class="d" data-r="date">Wed 25 Nov 2026</div>
+          <p class="t js-title">Thattekad at sunrise</p><div class="d" data-r="date">Wed 25 Nov 2026</div>
           <div class="grid2 num"><div><span class="label">Distance</span><b><span data-r="km">30.3</span><small>km</small></b></div><div><span class="label">Moving time</span><b><span data-r="movC">1:47</span><small>h</small></b></div><div><span class="label">Climb</span><b><span data-r="climb">249</span><small>m</small></b></div><div><span class="label">Avg speed</span><b><span data-r="avg">17.1</span><small>km/h</small></b></div></div>
           <div class="mk">Cycler</div></div>
         <div class="sc s5"><svg class="loop" viewBox="0 0 200 160"><use href="#loop"/></svg>
-          <h3 class="js-title">Thattekad at sunrise</h3><div class="d" data-r="date">Wed 25 Nov 2026</div>
+          <p class="t js-title">Thattekad at sunrise</p><div class="d" data-r="date">Wed 25 Nov 2026</div>
           <div class="grid2 num"><div><span class="label">Distance</span><b><span data-r="km">30.3</span><small>km</small></b></div><div><span class="label">Moving time</span><b><span data-r="movC">1:47</span><small>h</small></b></div><div><span class="label">Climb</span><b><span data-r="climb">249</span><small>m</small></b></div><div><span class="label">Avg speed</span><b><span data-r="avg">17.1</span><small>km/h</small></b></div></div>
           <div class="mk">Cycler</div></div>
       </div>
@@ -944,6 +961,7 @@
       <div><span class="label">Google Play</span><b><a href="https://tally.so/r/OQGl0A" rel="noopener">Closed beta, join</a></b></div>
       <div><span class="label">Exports</span><b>FIT, TCX, GPX</b></div>
       <div><span class="label">Reads</span><b>Health Connect</b></div>
+      <div><span class="label">Page updated</span><b><time datetime="2026-12-03">3 Dec 2026</time></b></div>
       <p style="grid-column:1/-1;font-size:14.5px;color:var(--muted)">Cycler does not check for updates. Install a newer release over the old one and your rides are kept. Back up now and then from Settings, Maps and data.</p>
     </div>
   </div>
@@ -979,7 +997,8 @@
       <details><summary>How do I back up my rides or move to a new phone?</summary><p>In Settings, open Maps and data and choose Back up everything. You get one zip file with your rides, routes, photos, segments, bikes, bike care and settings, which you can restore on another phone.</p></details>
       <details><summary>How is Cycler paid for, and can I support it?</summary><p>Cycler is free, with no ads and nothing to unlock, and it is built in spare time. If it is useful to you, you can pay it forward with a coffee at <a href="https://buymeacoffee.com/abhiramnj" rel="noopener">buymeacoffee.com/abhiramnj</a>. That money goes to what the app costs to build and publish, and keeps it free for the next rider. Support is optional and changes nothing in the app.</p></details>
       <details><summary>What data leaves my phone?</summary><p>Your rides, routes, photos, notes and health data stay on your phone. The app makes five kinds of request for maps, weather, route planning, place search and traffic signals, and once a week it sends an anonymous usage summary to a server Cycler runs. There is no account and there are no ads. Each request is listed in the privacy section on this page.</p></details>
-      <details><summary>Does Cycler track me?</summary><p>Not in the sense of following you. Once a week Cycler sends an anonymous summary of the previous week to a server it runs. It holds a random stats ID made on your phone, the app version, the week, the days you opened the app, rides started, finished and discarded, total distance, and how many times each feature was used. A second report has no ID and cannot be linked to the first. It gives the general area where rides started and ended, as a grid cell of about 10 km, with the number of rides and km per cell. Cycler never sends your exact location, routes or GPS tracks, place names or search text, ride names, notes or photos, speed, heart rate or Health Connect data, Android or advertising ID, device model, exact times or IP address. It is on by default. You can turn it off anytime in Settings, Privacy, and then nothing is counted or sent. Details are in the <a href="privacy.html#stats">privacy policy</a>.</p></details>
+      <details><summary>How is Cycler different from Strava or Komoot?</summary><p>Strava and Komoot are built around an account: your rides are kept on their servers, there is a social feed, and some features sit behind a paid plan. Cycler has no account, keeps every ride on your phone, has no paid plan and is open source. It has no social feed; you share a ride as a card or a flyover video instead, and you can export any ride as FIT, TCX or GPX to upload it elsewhere. A side-by-side table is on the <a href="compare.html">comparison page</a>.</p></details>
+      <details><summary>Does Cycler track me?</summary><p>No, not in the sense of following you. Once a week Cycler sends an anonymous summary of the previous week to a server it runs. It holds a random stats ID made on your phone, the app version, the week, the days you opened the app, rides started, finished and discarded, total distance, and how many times each feature was used. A second report has no ID and cannot be linked to the first. It gives the general area where rides started and ended, as a grid cell of about 10 km, with the number of rides and km per cell. Cycler never sends your exact location, routes or GPS tracks, place names or search text, ride names, notes or photos, speed, heart rate or Health Connect data, Android or advertising ID, device model, exact times or IP address. It is on by default. You can turn it off anytime in Settings, Privacy, and then nothing is counted or sent. Details are in the <a href="privacy.html#stats">privacy policy</a>.</p></details>
     </div>
   </div>
 </section>
@@ -1001,6 +1020,13 @@
           <a href="privacy.html">Privacy policy</a>
           <a href="terms.html">Terms of service</a>
           <a href="#donate">Support Cycler</a>
+        </div>
+        <div>
+          <p class="label">Learn more</p>
+          <a href="about.html">About Cycler</a>
+          <a href="compare.html">Cycler vs Strava, Komoot, OsmAnd</a>
+          <a href="plan-a-cycling-loop.html">How to plan a cycling loop</a>
+          <a href="offline-cycling.html">Riding offline</a>
         </div>
         <div>
           <p class="label">On this page</p>
