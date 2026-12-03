@@ -2,6 +2,24 @@
 
 Notable changes to the Cycler landing page. Versions use the `0.1.N` format.
 
+## 0.1.8
+
+### Added
+- Four content pages: `about.html` (who makes Cycler, why, how it is paid for), `compare.html`
+  (Cycler vs Strava, Komoot and OsmAnd), `plan-a-cycling-loop.html` and `offline-cycling.html`.
+  Each has its own title, description, Open Graph tags, `BreadcrumbList`, `FAQPage` (and `HowTo`
+  or `AboutPage`), a direct answer at the top, and is in the sitemap, `llms.txt` and `llms-full.txt`.
+- FAQ: "How is Cycler different from Strava or Komoot?", on the page and in the JSON-LD.
+- The author's `Person` data gains `jobTitle`, `worksFor` and `sameAs` (GitHub, LinkedIn, X).
+- A visible "Page updated" date in the install section; the footer has a "Learn more" column.
+
+### Changed
+- The hero `h1` now starts with a small kicker line, "Cycler, the free, open-source cycling app
+  for Android", above "Every ride, kept on your phone."; only the big line is animated.
+- The meta, Open Graph and Twitter descriptions are shortened to 150 characters.
+- Share-card titles are paragraphs, not five identical `h3`s.
+- "Does Cycler track me?" now opens with "No,".
+
 ## 0.1.7
 
 ### Added

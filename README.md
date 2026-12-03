@@ -70,7 +70,17 @@ What is in place:
   image, lazy loading below the fold. Lighthouse: SEO, accessibility and best practices 100.
 - `/.well-known/security.txt` with a contact address (renew its `Expires` line yearly).
 
+- **Content pages.** `about.html` (`AboutPage` + `Person`), `compare.html` (comparison table + `FAQPage`),
+  `plan-a-cycling-loop.html` (`HowTo` + `FAQPage`) and `offline-cycling.html` (`FAQPage`). Each opens
+  with a short direct answer, has a `BreadcrumbList`, links back to the home page and is in the
+  sitemap and `llms*.txt`. The hero `h1` carries the keywords in a small kicker line ("Cycler, the
+  free, open-source cycling app for Android"); `js/main.js` animates only `.h1-main`.
+
 No ratings or reviews are marked up, because the app has none to cite.
+
+The comparison page only states points about Strava, Komoot and OsmAnd that are stable and
+well known (account, where rides are kept, open source, price model, social feed, platforms).
+Re-check it when those apps change their plans.
 
 After changing the FAQ or the feature list, keep the JSON-LD `FAQPage` in step with the visible
 FAQ, and update `llms-full.txt`, which repeats both.
@@ -100,6 +110,7 @@ and the `lastmod` dates in `sitemap.xml` together.
 | `site.webmanifest`, `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `.well-known/security.txt` | Browser, crawler and AI-assistant metadata |
 | `fonts/`, `css/fonts.css`, `js/vendor/` | Self-hosted typefaces and GSAP |
 | `privacy.html`, `terms.html`, `css/legal.css` | Privacy policy and terms of service |
+| `about.html`, `compare.html`, `plan-a-cycling-loop.html`, `offline-cycling.html` | Content pages for search and AI assistants: who makes Cycler, the comparison with Strava, Komoot and OsmAnd, and two guides. They reuse `css/legal.css` |
 | `vercel.json` | Security headers, cache rules and the vercel.app redirect |
 | `analytics-worker/` | The visit-count collector (Cloudflare Worker + D1) and the laptop Metabase pipeline |
 | `docs/DESIGN.md` | The concept, tokens, sections and motion inventory |
