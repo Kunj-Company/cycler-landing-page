@@ -1,5 +1,7 @@
-# Fails when a page points at a CSS or JS file with a stale ?v= stamp. Those requests are cached
-# for a year, so a stale stamp would keep returning visitors on the old file.
+# Fails when generated files are stale:
+# - a page points at a CSS or JS file with a stale ?v= stamp (those are cached for a year);
+# - sitemap.xml does not match the pages' dateModified, or a visible "Updated" date disagrees;
+# - a page's Markdown copy (page.md) no longer matches the page.
 name: Check
 
 on:
@@ -11,8 +13,10 @@ permissions:
   contents: read
 
 jobs:
-  asset-stamps:
+  generated-files:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/stamp-assets.py --check
+      - run: python3 scripts/build-sitemap.py --check
+      - run: python3 scripts/build-markdown.py --check
