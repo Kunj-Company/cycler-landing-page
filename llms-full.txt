@@ -2,7 +2,7 @@
 
 > Cycler is a free, open-source cycling app for Android. It records rides with the screen off, plans routes and loops, and keeps every ride on the phone. There is no account and there are no ads. Rides stay on the phone. Anonymous usage stats are sent once a week and can be turned off in Settings. Licence: MIT. Requires Android 8.0 or later. Current version: 0.1.13.
 
-Cycler is available now as an APK on GitHub Releases and is in closed testing on Google Play (sign up for the beta at https://tally.so/r/OQGl0A), with a public listing coming soon. There is no iPhone version yet, because publishing one needs a paid Apple developer licence; if enough donations come in to cover it, an iPhone version will follow soon after. Today Cycler is Android only. Cycler is free and can be supported at https://buymeacoffee.com/abhiramnj. It is developed by [Abhiram N J](https://abhiramnj.com) and published by [Kunj Company](https://kunj.company).
+Cycler is available now as an APK on GitHub Releases and is in closed testing on Google Play (sign up for the beta at https://tally.so/r/OQGl0A), with a public listing coming soon. There is no iPhone version yet, because publishing one needs a paid Apple developer licence; if enough donations come in to cover it, an iPhone version will follow soon after. Today Cycler is Android only. Cycler is free and can be supported at https://buymeacoffee.com/abhiramnj. It is developed in Kerala, India, by [Abhiram N J](https://abhiramnj.com) and published by [Kunj Company](https://kunj.company).
 
 ## What it does
 
@@ -30,7 +30,7 @@ This is the long version of https://cycler.kunj.company/llms.txt: the whole webs
 - Licence: MIT, open source at https://github.com/Kunj-Company/cycler.
 - Account: none. Rides stay on the phone.
 - Get it: APK from https://github.com/Kunj-Company/cycler/releases (latest: 0.1.13). Google Play: closed testing; beta sign-up at https://tally.so/r/OQGl0A.
-- Developer: Abhiram N J (https://abhiramnj.com; GitHub https://github.com/twilighty-abhi). Publisher: Kunj Company (https://kunj.company). Contact: hellokunjcompany@gmail.com.
+- Developer: Abhiram N J (https://abhiramnj.com; GitHub https://github.com/twilighty-abhi). Publisher: Kunj Company (https://kunj.company), Kerala, India. Contact: hellokunjcompany@gmail.com.
 
 ## All features
 
@@ -139,6 +139,14 @@ Strava and Komoot are built around an account: your rides are kept on their serv
 
 No, not in the sense of following you. Once a week Cycler sends an anonymous summary of the previous week to a server it runs. It holds a random stats ID made on your phone, the app version, the week, the days you opened the app, rides started, finished and discarded, total distance, and how many times each feature was used. A second report has no ID and cannot be linked to the first. It gives the general area where rides started and ended, as a grid cell of about 10 km, with the number of rides and km per cell. Cycler never sends your exact location, routes or GPS tracks, place names or search text, ride names, notes or photos, speed, heart rate or Health Connect data, Android or advertising ID, device model, exact times or IP address. It is on by default. You can turn it off anytime in Settings, Privacy, and then nothing is counted or sent.
 
+## Cycler in India
+
+Cycler is made in Kerala. For riders in India: it is free with nothing to pay in rupees (no ads, no in-app purchases, no subscription); it uses kilometres, km/h and metres of climb, with no miles setting; it needs Android 8.0 or later; the app is in English (no Malayalam or Hindi yet); it installs from the APK on GitHub Releases, and Google Play is in closed testing. Recording uses GPS only, so it keeps going through the Western Ghats and forest roads with no signal; save the map and plan the loop before you leave. Before a ride it shows wind, temperature, rain chance and a rain warning, which helps in the monsoon, and a sunset warning for evening rides. Rides stay on the phone; Cycler does not claim compliance with India's Digital Personal Data Protection Act, 2023 on anyone's behalf, and the privacy policy lists what leaves the phone. Brevets (BRMs) in India are run under Audax India Randonneurs; organisers' GPX routes can be imported and followed in Cycler. Full page: https://cycler.kunj.company/cycling-app-india.html
+
+## Where Cycler works
+
+Cycler works in every country. Recording needs only GPS. Maps (OpenStreetMap via OpenFreeMap and CyclOSM), route planning (BRouter), place search (Photon) and weather (Open-Meteo) all cover the whole world; traffic signals come from the Overpass API wherever they are mapped. What changes by country is how complete OpenStreetMap is. Cycler is free in every country with no regional pricing, uses kilometres everywhere, and is in English. When riding abroad, plan and save the map on Wi-Fi, then ride with mobile data off. Full page: https://cycler.kunj.company/where-cycler-works.html
+
 ## Pages
 
 - Home: https://cycler.kunj.company/
@@ -146,6 +154,8 @@ No, not in the sense of following you. Once a week Cycler sends an anonymous sum
 - Cycler vs Strava, Komoot and OsmAnd: https://cycler.kunj.company/compare.html
 - How to plan a cycling loop (guide): https://cycler.kunj.company/plan-a-cycling-loop.html
 - Riding offline with Cycler (what works without signal): https://cycler.kunj.company/offline-cycling.html
+- Cycler in India (kilometres, monsoon and heat, the ghats without signal, brevets, the DPDP Act): https://cycler.kunj.company/cycling-app-india.html
+- Where Cycler works (what works in every country, what changes, riding abroad): https://cycler.kunj.company/where-cycler-works.html
 - Privacy policy: https://cycler.kunj.company/privacy.html (app stats: #stats, website visit counts: #webstats)
 - Terms of service: https://cycler.kunj.company/terms.html
 - Donate: https://cycler.kunj.company/#donate

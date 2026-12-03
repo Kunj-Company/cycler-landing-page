@@ -2,7 +2,7 @@
 
 > Cycler is a free, open-source cycling app for Android. It records rides with the screen off, plans routes and loops, and keeps every ride on the phone. There is no account and there are no ads. Rides stay on the phone. Anonymous usage stats are sent once a week and can be turned off in Settings. Licence: MIT. Requires Android 8.0 or later. Current version: 0.1.13.
 
-Cycler is available now as an APK on GitHub Releases and is in closed testing on Google Play (sign up for the beta at https://tally.so/r/OQGl0A), with a public listing coming soon. There is no iPhone version yet, because publishing one needs a paid Apple developer licence; if enough donations come in to cover it, an iPhone version will follow soon after. Today Cycler is Android only. Cycler is free and can be supported at https://buymeacoffee.com/abhiramnj. It is developed by [Abhiram N J](https://abhiramnj.com) and published by [Kunj Company](https://kunj.company).
+Cycler is available now as an APK on GitHub Releases and is in closed testing on Google Play (sign up for the beta at https://tally.so/r/OQGl0A), with a public listing coming soon. There is no iPhone version yet, because publishing one needs a paid Apple developer licence; if enough donations come in to cover it, an iPhone version will follow soon after. Today Cycler is Android only. Cycler is free and can be supported at https://buymeacoffee.com/abhiramnj. It is developed in Kerala, India, by [Abhiram N J](https://abhiramnj.com) and published by [Kunj Company](https://kunj.company).
 
 ## What it does
 
@@ -30,6 +30,8 @@ The website keeps cookie-free visit counts on Cloudflare: page, referring site, 
 - [Cycler vs Strava, Komoot and OsmAnd](https://cycler.kunj.company/compare.html)
 - [How to plan a cycling loop](https://cycler.kunj.company/plan-a-cycling-loop.html)
 - [Riding offline with Cycler](https://cycler.kunj.company/offline-cycling.html)
+- [Cycler in India: a free cycling app made in Kerala](https://cycler.kunj.company/cycling-app-india.html)
+- [Where Cycler works: maps, routing and weather worldwide](https://cycler.kunj.company/where-cycler-works.html)
 - [Privacy policy](https://cycler.kunj.company/privacy.html)
 - [Terms of service](https://cycler.kunj.company/terms.html)
 - [Source of this website](https://github.com/Kunj-Company/cycler-landing-page)
