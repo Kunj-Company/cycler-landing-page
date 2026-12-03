@@ -30,6 +30,14 @@ Open <http://localhost:8000> and check your change at a desktop width and at abo
   turned on and with GSAP blocked. Animate `transform` and `opacity`, not layout.
 - **The route line depends on layout.** It is built from element offsets, so do not animate the
   size or position of `.lane`, `.ch-in` or `.stone` containers with anything but transforms.
+- **Stamp CSS and JS.** After editing anything in `css/` or `js/`, run
+  `python3 scripts/stamp-assets.py` and commit the updated pages. Stamped files are cached for a
+  year; CI fails on a stale stamp.
+- **No inline styles.** The CSP blocks `style=""` attributes and `<style>` blocks. Put one-off
+  styles in a `u-*` class at the end of `css/styles.css`. Setting `element.style` from a script is
+  fine.
+- **Font weights.** Headings use Bricolage at 700-800 and text uses Hanken at 400-700; the font
+  files contain only those weights. See the Type note in the README before using another.
 - **Pin library versions.** Libraries are self-hosted by exact version, with the version in the
   file name (`js/vendor/gsap-3.12.5.min.js`), because those files are cached for a year. A new
   version is a new file name. The only external script is the planner's MapLibre from cdnjs.

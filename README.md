@@ -65,10 +65,24 @@ What is in place:
   `rel="alternate"`. They are served as UTF-8 plain text.
 - **Speed.** Fonts (`fonts/`, preloaded) and GSAP (`js/vendor/`) are self-hosted with a one-year
   immutable cache; only the planner's map library comes from cdnjs, and only when you reach it.
-  Scripts are deferred.
+  Scripts are deferred. The site's own CSS and JS are linked with a content stamp
+  (`css/styles.css?v=8f966bd0`), and stamped requests are cached for a year too; see
+  [Asset stamps](#asset-stamps). The fonts carry only the weights in use, and metric-matched Arial
+  fallbacks stop text from reflowing when they swap in. The intro waits at most 600 ms for the
+  fonts, and the hero paragraph is painted under the loader from the first frame.
+- **Bing and IndexNow.** After a push to `main` changes pages, a GitHub Action
+  (`.github/workflows/indexnow.yml`, `scripts/indexnow.py`) waits until Vercel serves them, then
+  sends the changed URLs to IndexNow. The key file is `baef41231ec443608a2224acf461bc00.txt` at
+  the root; it is public by design.
 - **Accessibility.** One `h1`, section `h2`s, landmarks, a skip link, alt text and sizes on every
   image, lazy loading below the fold. Lighthouse: SEO, accessibility and best practices 100.
 - `/.well-known/security.txt` with a contact address (renew its `Expires` line yearly).
+- **Security headers.** A strict CSP with no `'unsafe-inline'` for scripts or styles (the one
+  inline script is allowed by its hash), HSTS, `nosniff`, `DENY` framing, a referrer policy and a
+  permissions policy, all in `vercel.json`. Markup cannot carry `style=""` attributes; one-off
+  styles are the `u-*` classes at the end of `css/styles.css`.
+- **Short URLs.** `/about`, `/compare`, `/plan-a-cycling-loop`, `/offline-cycling`, `/privacy`
+  and `/terms` (with or without a trailing slash) redirect permanently to their `.html` pages.
 
 - **Content pages.** `about.html` (`AboutPage` + `Person`), `compare.html` (comparison table + `FAQPage`),
   `plan-a-cycling-loop.html` (`HowTo` + `FAQPage`) and `offline-cycling.html` (`FAQPage`). Each opens
@@ -105,13 +119,15 @@ and the `lastmod` dates in `sitemap.xml` together.
 | `js/default-loop.js` | The stored default loop: place, settings and the routed track |
 | `js/main.js` | The ride model, the planner, scroll-ride logic, the demos, and the GSAP choreography |
 | `js/stats.js` | Cookie-free visit-count beacon (see [Visit counts](#visit-counts)) |
-| `404.html` | Self-contained "you have left the route" page |
+| `404.html`, `css/notfound.css` | The "you have left the route" page and its own stylesheet |
 | `img/` | App logo, icons, social preview and screenshots |
 | `site.webmanifest`, `robots.txt`, `sitemap.xml`, `llms.txt`, `llms-full.txt`, `.well-known/security.txt` | Browser, crawler and AI-assistant metadata |
 | `fonts/`, `css/fonts.css`, `js/vendor/` | Self-hosted typefaces and GSAP |
 | `privacy.html`, `terms.html`, `css/legal.css` | Privacy policy and terms of service |
 | `about.html`, `compare.html`, `plan-a-cycling-loop.html`, `offline-cycling.html` | Content pages for search and AI assistants: who makes Cycler, the comparison with Strava, Komoot and OsmAnd, and two guides. They reuse `css/legal.css` |
-| `vercel.json` | Security headers, cache rules and the vercel.app redirect |
+| `vercel.json` | Security headers, cache rules, the vercel.app redirect and the short-URL redirects |
+| `scripts/stamp-assets.py` | Stamps CSS and JS links with a content hash; `--check` runs in CI |
+| `scripts/indexnow.py`, `.github/workflows/` | IndexNow ping after deploys, and the stamp check |
 | `analytics-worker/` | The visit-count collector (Cloudflare Worker + D1) and the laptop Metabase pipeline |
 | `docs/DESIGN.md` | The concept, tokens, sections and motion inventory |
 
@@ -130,7 +146,21 @@ and the `lastmod` dates in `sitemap.xml` together.
   [docs/DESIGN.md](docs/DESIGN.md).
 - **Fallback.** With reduced motion turned on, or if GSAP does not load, every section is visible
   and static. The scroll-ride itself needs no library.
-- **Type.** Bricolage Grotesque and Hanken Grotesk (OFL), self-hosted in `fonts/` (variable, latin and latin-ext) with `css/fonts.css`; the two latin files are preloaded.
+- **Type.** Bricolage Grotesque and Hanken Grotesk (OFL), self-hosted in `fonts/` (variable, latin and latin-ext) with `css/fonts.css`; the two latin files are preloaded. The weight axis is cut to what the site uses: Bricolage 700-800 for headings, Hanken 400-700 for text (the `-w700-800` and `-w400-700` in the file names). A new weight outside those ranges needs the files cut again from the Google Fonts originals with fontTools' `varLib.instancer`, under a new file name.
+
+## Asset stamps
+
+Every page links the site's own CSS and JS with a short content hash, `js/main.js?v=765c5811`.
+Requests with `?v=` are cached for a year, and the unstamped paths still revalidate on every
+visit. After changing anything in `css/` or `js/`, run:
+
+```sh
+python3 scripts/stamp-assets.py
+```
+
+and commit the pages with it. The **Check** workflow runs `--check` on every push and pull request
+and fails if a stamp is stale, because a stale stamp would keep returning visitors on the old file
+for a year. `js/vendor/` and `fonts/` are not stamped: their versions are in the file names.
 
 ## Services the planner calls
 

@@ -2,6 +2,26 @@
 
 Notable changes to the Cycler landing page. Versions use the `0.1.N` format.
 
+## 0.1.9
+
+### Changed
+- The intro waits at most 600 ms for the fonts (was 1.5 s), and the hero paragraph only rises
+  instead of fading in, so the page's largest text is painted from the first frame.
+- Fonts cut to the weights in use (Bricolage 700-800, Hanken 400-700): the two preloaded files go
+  from 112 KB to 85 KB. They are new file names, so year-long caches pick them up.
+- Metric-matched Arial fallbacks for both fonts, so text does not reflow when they load.
+- The site's CSS and JS are linked with a content stamp (`?v=`) and cached for a year;
+  `scripts/stamp-assets.py` writes the stamps and CI checks them.
+- The CSP no longer allows inline styles: every `style=""` attribute became a `u-*` class, and the
+  404 page's styles moved to `css/notfound.css`.
+- The mobile menu button and menu links are 48 px tall.
+
+### Added
+- IndexNow: a key file and a GitHub Action that sends changed pages to Bing and the other IndexNow
+  engines once Vercel has deployed them.
+- `/about`, `/compare`, `/plan-a-cycling-loop`, `/offline-cycling`, `/privacy` and `/terms`
+  redirect to their `.html` pages.
+
 ## 0.1.8
 
 ### Added
