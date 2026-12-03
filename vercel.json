@@ -5,7 +5,7 @@
       "headers": [
         {
           "key": "Content-Security-Policy",
-          "value": "default-src 'self'; script-src 'self' 'sha256-7DNOI3mIeveD8d1s62DiqIFolEWYnLwob/pFsMNozWE=' https://cdnjs.cloudflare.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com; font-src 'self'; img-src 'self' data: blob: https://tiles.openfreemap.org; connect-src 'self' https://tiles.openfreemap.org https://photon.komoot.io https://brouter.de https://api.open-meteo.com https://cycler-web-stats.hi-480.workers.dev; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
+          "value": "default-src 'self'; script-src 'self' 'sha256-7DNOI3mIeveD8d1s62DiqIFolEWYnLwob/pFsMNozWE=' https://cdnjs.cloudflare.com; style-src 'self' https://cdnjs.cloudflare.com; font-src 'self'; img-src 'self' data: blob: https://tiles.openfreemap.org; connect-src 'self' https://tiles.openfreemap.org https://photon.komoot.io https://brouter.de https://api.open-meteo.com https://cycler-web-stats.hi-480.workers.dev; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests"
         },
         {
           "key": "Strict-Transport-Security",
@@ -52,6 +52,21 @@
       ]
     },
     {
+      "source": "/(css|js)/(.*)",
+      "has": [
+        {
+          "type": "query",
+          "key": "v"
+        }
+      ],
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
       "source": "/(sitemap.xml|robots.txt|llms.txt|llms-full.txt|site.webmanifest)",
       "headers": [
         {
@@ -89,6 +104,16 @@
         }
       ],
       "destination": "https://cycler.kunj.company/$1",
+      "permanent": true
+    },
+    {
+      "source": "/:page(about|compare|plan-a-cycling-loop|offline-cycling|privacy|terms)",
+      "destination": "/:page.html",
+      "permanent": true
+    },
+    {
+      "source": "/:page(about|compare|plan-a-cycling-loop|offline-cycling|privacy|terms)/",
+      "destination": "/:page.html",
       "permanent": true
     }
   ]

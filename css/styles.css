@@ -17,8 +17,8 @@
   --hair:#D8DBD2;
   --park:#DCE5D2;
   --water:#CFE0EA;
-  --display:"Bricolage Grotesque","Arial Narrow",system-ui,sans-serif;
-  --body:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --display:"Bricolage Grotesque","Bricolage Fallback","Arial Narrow",system-ui,sans-serif;
+  --body:"Hanken Grotesk","Hanken Fallback",system-ui,-apple-system,"Segoe UI",sans-serif;
   --lane:110px;
   --wrap:1120px;
 }
@@ -86,10 +86,10 @@ p{margin:0;max-width:58ch}
 .prog{position:absolute;left:30px;right:30px;bottom:0;height:2px;border-radius:2px;background:rgba(37,99,235,.28);overflow:hidden;opacity:0;transition:opacity .4s}
 .top.stuck .prog{opacity:1}
 .prog i{display:block;height:100%;background:var(--rec);transform-origin:0 50%;transform:scaleX(0)}
-.menu{display:none;position:relative;width:42px;height:42px;border-radius:50%;border:0;background:rgba(28,28,26,.08);color:inherit;cursor:pointer}
+.menu{display:none;position:relative;width:48px;height:48px;border-radius:50%;border:0;background:rgba(28,28,26,.08);color:inherit;cursor:pointer}
 .top.dark .menu{background:rgba(255,255,255,.14)}
-.menu i{position:absolute;left:13px;right:13px;height:2px;border-radius:2px;background:currentColor;transition:transform .35s cubic-bezier(.2,.9,.2,1)}
-.menu i:first-child{top:17px}.menu i:last-child{top:23px}
+.menu i{position:absolute;left:16px;right:16px;height:2px;border-radius:2px;background:currentColor;transition:transform .35s cubic-bezier(.2,.9,.2,1)}
+.menu i:first-child{top:20px}.menu i:last-child{top:26px}
 .top.open .menu i:first-child{transform:translateY(3px) rotate(45deg)}
 .top.open .menu i:last-child{transform:translateY(-3px) rotate(-45deg)}
 @media(max-width:720px){
@@ -98,7 +98,7 @@ p{margin:0;max-width:58ch}
   .links{position:absolute;left:0;right:0;top:calc(100% + 8px);flex-direction:column;align-items:stretch;gap:0;padding:8px;border-radius:22px;background:rgba(255,255,255,.9);border:1px solid rgba(255,255,255,.8);box-shadow:0 20px 50px -18px rgba(28,28,26,.4);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);opacity:0;visibility:hidden;transform:translateY(-10px) scale(.97);transform-origin:50% 0;transition:opacity .25s,transform .35s cubic-bezier(.2,.9,.2,1),visibility 0s .35s}
   .top.dark .links{background:rgba(28,29,33,.92);border-color:rgba(255,255,255,.13)}
   .top.open .links{opacity:1;visibility:visible;transform:none;transition-delay:0s}
-  .links a{font-size:17px;padding:15px 16px;border-radius:14px;opacity:1}
+  .links a{font-size:17px;padding:16px;border-radius:14px;opacity:1}
   .links a[aria-current]{background:rgba(127,127,127,.16)}
 }
 @media(prefers-reduced-motion:reduce){.navbar,.navbar::before,.ind,.get,.get::after,.links,.menu i{transition:none}}
@@ -599,3 +599,25 @@ footer{border-top:1px solid var(--hair);padding:64px 0 calc(40px + env(safe-area
 }
 .hero-note a,.store-note a,.meta b a{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 .hero-note a:hover,.store-note a:hover,.meta b a:hover{text-decoration-thickness:2px}
+
+/* ---------- one-off styles ----------
+   These used to be style="" attributes. The CSP has no 'unsafe-inline' for styles, so markup
+   cannot carry them. !important keeps them as strong as an inline style was. Bar widths are left
+   without it, because the script animates and resets them through element.style. */
+.u-abs{position:absolute!important}
+.u-center{justify-content:center!important}
+.u-full{width:100%!important}
+.u-muted{color:var(--muted)!important}
+.u-rec{color:var(--rec)!important}
+.u-note{font-size:14.5px!important;color:var(--muted)!important}
+.u-note-lg{font-size:15.5px!important;color:var(--muted)!important}
+.u-span{grid-column:1/-1!important}
+.u-time{font:700 1.4rem var(--body)!important}
+.u-row{display:flex!important;justify-content:space-between!important;align-items:center!important;gap:12px!important}
+.u-wrap{flex-wrap:wrap!important}
+.u-stack{display:flex!important;flex-direction:column!important;gap:28px!important;align-items:flex-start!important}
+.u-mt14{margin-top:14px!important}
+.bar>span.w38{width:38%}.bar>span.w43{width:43%}.bar>span.w49{width:49%}
+.bar>span.w61{width:61%}.bar>span.w95{width:95%}.bar>span.w100{width:100%}
+.bar>span.u-bg-rec{background:var(--rec)}
+.bar>span.u-bg-ok{background:#2F7D4F}

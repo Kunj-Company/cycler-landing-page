@@ -38,16 +38,16 @@
 <link rel="dns-prefetch" href="https://brouter.de">
 <link rel="dns-prefetch" href="https://photon.komoot.io">
 <link rel="dns-prefetch" href="https://tiles.openfreemap.org">
-<link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/fonts.css">
+<link rel="preload" href="fonts/bricolage-grotesque-latin-w700-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/hanken-grotesk-latin-w400-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css?v=d9b14364">
 <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("pre");setTimeout(function(){document.documentElement.classList.remove("pre")},3500)}</script>
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/styles.css?v=8f966bd0">
 <script defer src="js/vendor/gsap-3.12.5.min.js"></script>
 <script defer src="js/vendor/ScrollTrigger-3.12.5.min.js"></script>
-<script defer src="js/default-loop.js"></script>
-<script defer src="js/main.js"></script>
-<script defer src="js/stats.js"></script>
+<script defer src="js/default-loop.js?v=e293ceaa"></script>
+<script defer src="js/main.js?v=765c5811"></script>
+<script defer src="js/stats.js?v=9e160eac"></script>
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -330,7 +330,7 @@
 </head>
 <body>
 
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<svg class="u-abs" width="0" height="0" aria-hidden="true">
   <defs>
     <symbol id="loop" viewBox="0 0 200 160"><path class="js-blob" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle class="js-blob-start" r="4.2" fill="currentColor"/></symbol>
   </defs>
@@ -546,9 +546,9 @@
           <div class="follow"><span class="dotp"></span><div><b class="js-title">Thattekad at sunrise</b><span class="num"><span data-r="km">30.3</span> km to go</span></div></div>
           <span class="label">This week</span>
           <div class="big num"><span id="startKm">24.6</span><small>/ 50 km</small></div>
-          <div class="bar"><span style="width:49%"></span></div>
-          <p style="font-size:14.5px;color:var(--muted)" class="num" id="startWx">19°, wind 6 km/h NE, rain 10%</p>
-          <a class="btn" href="#screenoff" style="justify-content:center">▶&nbsp; Start ride</a>
+          <div class="bar"><span class="w49"></span></div>
+          <p class="num u-note" id="startWx">19°, wind 6 km/h NE, rain 10%</p>
+          <a class="btn u-center" href="#screenoff">▶&nbsp; Start ride</a>
         </div>
       </div>
     </div>
@@ -628,9 +628,9 @@
           </svg>
           <div class="workout">
             <div><span class="label">Workout, block 4 of 11</span><br><strong>Hard 2 of 5</strong></div>
-            <div class="num" id="wkTime" style="font:700 1.4rem var(--body)">02:31</div>
+            <div class="num u-time" id="wkTime">02:31</div>
           </div>
-          <div class="bar"><span id="wkBar" style="width:38%;background:var(--rec)"></span></div>
+          <div class="bar"><span class="w38 u-bg-rec" id="wkBar"></span></div>
         </div>
       </div>
     </div>
@@ -649,11 +649,11 @@
         <div class="card panel pause" id="pauseCard" data-state="recording" aria-live="polite">
           <svg class="chai" viewBox="0 0 90 110" aria-hidden="true"><g class="steam" fill="none" stroke="#9B9A97" stroke-width="3" stroke-linecap="round"><path d="M30 44c-8-10 8-14 0-26"/><path d="M45 40c-8-10 8-14 0-26"/><path d="M60 44c-8-10 8-14 0-26"/></g><path d="M22 52h46l-6 50a6 6 0 0 1-6 5H34a6 6 0 0 1-6-5z" fill="#fff" stroke="#1C1C1A" stroke-width="2.5"/><path d="M25.6 68h38.8l-4 33a4 4 0 0 1-4 3.5H33.6a4 4 0 0 1-4-3.5z" fill="#C98A4B"/></svg>
           <div class="state"><span class="recdot"></span><span class="js-status">Recording</span></div>
-          <div class="grid2 num" style="width:100%">
+          <div class="grid2 num u-full">
             <div><span class="label">Moving time</span><b class="js-moving">00:00</b></div>
             <div><span class="label">Time on this page</span><b class="js-elapsed">00:00</b></div>
           </div>
-          <p class="fine" style="color:var(--muted)">Moving time only counts while you scroll through the ride.</p>
+          <p class="fine u-muted">Moving time only counts while you scroll through the ride.</p>
         </div>
       </div>
     </div>
@@ -673,10 +673,10 @@
           </ul>
         </div>
         <div class="card panel">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><span class="label">Offline maps</span>
+          <div class="u-row"><span class="label">Offline maps</span>
             <span class="sig"><svg width="26" height="18" viewBox="0 0 26 18" aria-hidden="true"><rect class="sb" x="0" y="12" width="5" height="6" rx="1" fill="#1C1C1A"/><rect class="sb" x="7" y="8" width="5" height="10" rx="1" fill="#1C1C1A"/><rect class="sb" x="14" y="4" width="5" height="14" rx="1" fill="#1C1C1A"/><rect class="sb" x="21" y="0" width="5" height="18" rx="1" fill="#1C1C1A"/></svg><span id="sigTxt">4G</span></span></div>
           <div class="big num">Saved<small>around you</small></div>
-          <div class="bar"><span style="width:100%;background:#2F7D4F"></span></div>
+          <div class="bar"><span class="w100 u-bg-ok"></span></div>
           <div class="grid2 num">
             <div><span class="label">Maps, planning, weather</span><b>Need internet</b></div>
             <div><span class="label">Recording</span><b>Does not</b></div>
@@ -721,7 +721,7 @@
           </div>
           <label class="label" for="notes">Notes</label>
           <textarea id="notes">Started early to beat the traffic. Legs felt great on the climb, and the descent was the best part.</textarea>
-          <button class="btn" type="submit" style="justify-content:center">Save ride</button>
+          <button class="btn u-center" type="submit">Save ride</button>
           <p class="saved-note" id="savedNote" role="status"></p>
         </form>
       </div>
@@ -757,7 +757,7 @@
           <p class="t js-title">Thattekad at sunrise</p><div class="d" data-r="date">Wed 25 Nov 2026</div>
           <div class="grid2 num"><div><span class="label">Distance</span><b><span data-r="km">30.3</span><small>km</small></b></div><div><span class="label">Moving time</span><b><span data-r="movC">1:47</span><small>h</small></b></div><div><span class="label">Climb</span><b><span data-r="climb">249</span><small>m</small></b></div><div><span class="label">Avg speed</span><b><span data-r="avg">17.1</span><small>km/h</small></b></div></div>
           <div class="mk">Cycler</div></div>
-        <div class="sc s2"><svg class="loop" viewBox="0 0 200 160" style="color:#E5484D"><use href="#loop"/></svg>
+        <div class="sc s2"><svg class="loop u-rec" viewBox="0 0 200 160"><use href="#loop"/></svg>
           <div class="inner"><p class="t js-title">Thattekad at sunrise</p><div class="d" data-r="date">Wed 25 Nov 2026</div>
           <div class="grid2 num"><div><span class="label">Distance</span><b><span data-r="km">30.3</span><small>km</small></b></div><div><span class="label">Moving time</span><b><span data-r="movC">1:47</span><small>h</small></b></div><div><span class="label">Climb</span><b><span data-r="climb">249</span><small>m</small></b></div><div><span class="label">Avg speed</span><b><span data-r="avg">17.1</span><small>km/h</small></b></div></div>
           <div class="mk">Cycler</div></div></div>
@@ -765,7 +765,7 @@
           <p class="t js-title">Thattekad at sunrise</p><div class="d" data-r="date">Wed 25 Nov 2026</div>
           <div class="grid2 num"><div><span class="label">Distance</span><b><span data-r="km">30.3</span><small>km</small></b></div><div><span class="label">Moving time</span><b><span data-r="movC">1:47</span><small>h</small></b></div><div><span class="label">Climb</span><b><span data-r="climb">249</span><small>m</small></b></div><div><span class="label">Avg speed</span><b><span data-r="avg">17.1</span><small>km/h</small></b></div></div>
           <div class="mk">Cycler</div></div>
-        <div class="sc s4"><svg class="prof" viewBox="0 0 400 150" preserveAspectRatio="none"><path class="js-prof" fill="#2563EB" opacity=".85"/></svg><svg class="loop" viewBox="0 0 200 160" style="color:#E5484D"><use href="#loop"/></svg>
+        <div class="sc s4"><svg class="prof" viewBox="0 0 400 150" preserveAspectRatio="none"><path class="js-prof" fill="#2563EB" opacity=".85"/></svg><svg class="loop u-rec" viewBox="0 0 200 160"><use href="#loop"/></svg>
           <p class="t js-title">Thattekad at sunrise</p><div class="d" data-r="date">Wed 25 Nov 2026</div>
           <div class="grid2 num"><div><span class="label">Distance</span><b><span data-r="km">30.3</span><small>km</small></b></div><div><span class="label">Moving time</span><b><span data-r="movC">1:47</span><small>h</small></b></div><div><span class="label">Climb</span><b><span data-r="climb">249</span><small>m</small></b></div><div><span class="label">Avg speed</span><b><span data-r="avg">17.1</span><small>km/h</small></b></div></div>
           <div class="mk">Cycler</div></div>
@@ -806,7 +806,7 @@
     </div>
     <div class="back-grid">
       <div class="panel act">
-        <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center">
+        <div class="u-row u-wrap">
           <h3>Activity, 16 to 22 Nov</h3>
           <div class="seg" role="radiogroup" aria-label="Chart shows" id="metric">
             <button type="button" class="chip" role="radio" aria-checked="true" data-m="0">Distance</button>
@@ -817,24 +817,24 @@
         <div class="big num" id="actTotal">63.4<small>km</small></div>
         <div class="bars" id="bars" role="img" aria-label="Rides on Monday, Wednesday and Saturday"><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div>
         <div class="days"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div>
-        <p class="fine" style="color:var(--muted)">Sample week. Weekly goal of 50 km reached on Saturday.</p>
+        <p class="fine u-muted">Sample week. Weekly goal of 50 km reached on Saturday.</p>
       </div>
       <div class="panel care">
         <h3>Bike care</h3>
-        <div class="job"><div class="r"><b>Lube the chain</b><button type="button" class="chip" id="lubeBtn">Mark done</button></div><small class="num" id="lubeTxt">238 of 250 km since last time</small><div class="bar due" id="lubeBar"><span style="width:95%"></span></div></div>
-        <div class="job"><div class="r"><b>Check tyre pressure</b></div><small class="num">3 of 7 days</small><div class="bar"><span style="width:43%"></span></div></div>
-        <div class="job"><div class="r"><b>Full service</b></div><small class="num">1,840 of 3,000 km</small><div class="bar"><span style="width:61%"></span></div></div>
-        <p class="fine" style="color:var(--muted)">Jobs run on kilometres or days. You write the list.</p>
+        <div class="job"><div class="r"><b>Lube the chain</b><button type="button" class="chip" id="lubeBtn">Mark done</button></div><small class="num" id="lubeTxt">238 of 250 km since last time</small><div class="bar due" id="lubeBar"><span class="w95"></span></div></div>
+        <div class="job"><div class="r"><b>Check tyre pressure</b></div><small class="num">3 of 7 days</small><div class="bar"><span class="w43"></span></div></div>
+        <div class="job"><div class="r"><b>Full service</b></div><small class="num">1,840 of 3,000 km</small><div class="bar"><span class="w61"></span></div></div>
+        <p class="fine u-muted">Jobs run on kilometres or days. You write the list.</p>
       </div>
       <div class="panel segm">
         <h3>Segments</h3>
-        <p style="font-size:15.5px;color:var(--muted)">Cut a stretch from any ride. Every ride over it is timed and ranked against your own past efforts.</p>
+        <p class="u-note-lg">Cut a stretch from any ride. Every ride over it is timed and ranked against your own past efforts.</p>
         <div class="rank num">
           <span class="best">1</span><span class="best">Wed 18 Nov</span><span class="best">11:42</span>
           <span>2</span><span>Sat 7 Nov</span><span>12:09</span>
           <span>3</span><span>Fri 23 Oct</span><span>12:51</span>
         </div>
-        <p class="fine" style="color:var(--muted)">Tea stall climb, 3.1 km. Sample times.</p>
+        <p class="fine u-muted">Tea stall climb, 3.1 km. Sample times.</p>
       </div>
     </div>
 
@@ -938,7 +938,7 @@
 <!-- ================= INSTALL ================= -->
 <section class="sec quiet" id="install">
   <div class="wrap get-grid">
-    <div style="display:flex;flex-direction:column;gap:28px;align-items:flex-start">
+    <div class="u-stack">
       <h2>Tomorrow morning, take it with you.</h2>
       <ol class="steps">
         <li><p>Download <b>Cycler-0.1.13.apk</b> from the Releases page on an Android 8.0+ phone and open it.</p></li>
@@ -962,7 +962,7 @@
       <div><span class="label">Exports</span><b>FIT, TCX, GPX</b></div>
       <div><span class="label">Reads</span><b>Health Connect</b></div>
       <div><span class="label">Page updated</span><b><time datetime="2026-12-03">3 Dec 2026</time></b></div>
-      <p style="grid-column:1/-1;font-size:14.5px;color:var(--muted)">Cycler does not check for updates. Install a newer release over the old one and your rides are kept. Back up now and then from Settings, Maps and data.</p>
+      <p class="u-note u-span">Cycler does not check for updates. Install a newer release over the old one and your rides are kept. Back up now and then from Settings, Maps and data.</p>
     </div>
   </div>
   <div class="wrap">

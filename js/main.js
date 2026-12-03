@@ -432,7 +432,10 @@ function intro(){
     .from('#heroMap',{scale:1.22,duration:2.4,ease:'power3.out'},0)
     .from(HS.chars,{yPercent:112,duration:1,stagger:.014},.45)
     .from('.hl-u path',{strokeDashoffset:1,duration:.9,ease:'power3.inOut'},1.25)
-    .from('.hero-sub>*',{y:26,autoAlpha:0,duration:1,stagger:.1},.85)
+    /* the first paragraph only rises, never fades: it stays painted under the loader, so the page's
+       largest text is on screen from the first frame instead of after the intro */
+    .from('.hero-sub>p:first-child',{y:26,duration:1},.85)
+    .from('.hero-sub>:not(:first-child)',{y:26,autoAlpha:0,duration:1,stagger:.1},.95)
     .from('.navbar',{y:-28,autoAlpha:0,duration:1,clearProps:'transform'},.95)
     .from('.phone',{yPercent:34,rotationY:-38,rotationX:16,rotation:-5,autoAlpha:0,duration:1.7,ease:'expo.out'},.55)
     .from('.sheet',{yPercent:105,duration:1.1,ease:'expo.out'},1.15)
@@ -471,7 +474,8 @@ function introAway(){
 /* measure first, then give the browser two quiet frames before the first beat */
 var started=false;function go(){if(started)return;started=true;ScrollTrigger.refresh();requestAnimationFrame(function(){requestAnimationFrame(function(){
   var away=heroP>.03||hero.getBoundingClientRect().bottom<innerHeight*.5;(away?introAway:intro)()})})}
-if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go);setTimeout(go,1500);
+/* start on the fonts, but never hold the page behind the loader for more than 600 ms waiting for them */
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(go);setTimeout(go,600);
 
 /* hero: scroll. On a screen with room the hero pins: the copy leaves through its masks, the phone
    lies flat in the middle, and day turns to night slowly. The phone's screen dims to the

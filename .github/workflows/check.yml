@@ -1,0 +1,18 @@
+# Fails when a page points at a CSS or JS file with a stale ?v= stamp. Those requests are cached
+# for a year, so a stale stamp would keep returning visitors on the old file.
+name: Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  asset-stamps:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/stamp-assets.py --check
