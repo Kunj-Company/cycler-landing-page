@@ -2,6 +2,24 @@
 
 Notable changes to the Cycler landing page. Versions use the `0.1.N` format.
 
+## 0.1.10
+
+### Added
+- `cycling-app-india.html`: Cycler for riders in India, made in Kerala. Kilometres, monsoon and
+  heat, the ghats without signal, brevets, the DPDP Act, seven India questions in an `FAQPage`,
+  and links to Audax India Randonneurs, the Cycling Federation of India and OpenStreetMap India.
+- `where-cycler-works.html`: what works in every country, what changes by country, riding abroad,
+  and the list of country pages.
+- Both pages are in the content-page nav and footers, the home footer, the sitemap, `llms.txt`
+  and `llms-full.txt`.
+- The `Organization` and `Person` JSON-LD now say Kerala, India; so do `llms.txt` and
+  `llms-full.txt`.
+- `robots.txt` has a `Content-Signal` line (search, AI input and AI training all allowed).
+
+### Changed
+- Privacy and terms titles lengthened to 54 and 56 characters, and the privacy description
+  shortened to 150, to fit the 30-60 and 120-160 limits.
+
 ## 0.1.9
 
 ### Changed

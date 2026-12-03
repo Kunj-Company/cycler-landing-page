@@ -90,6 +90,14 @@ What is in place:
   sitemap and `llms*.txt`. The hero `h1` carries the keywords in a small kicker line ("Cycler, the
   free, open-source cycling app for Android"); `js/main.js` animates only `.h1-main`.
 
+- **Country pages.** `cycling-app-india.html` (`lang="en-IN"`: kilometres, monsoon and heat,
+  the ghats without signal, brevets, the DPDP Act, three verified local organisations) and
+  `where-cycler-works.html` (what works in every country, what changes, riding abroad, an
+  `ItemList` of country pages). A country only gets a page when there is something real and local
+  to say; the app is English-only and works worldwide, so more country or language pages would
+  be near-duplicates. No `hreflang`: the India page is its own topic, not a regional copy of the
+  home page. Re-check the linked organisations yearly.
+
 No ratings or reviews are marked up, because the app has none to cite.
 
 The comparison page only states points about Strava, Komoot and OsmAnd that are stable and
