@@ -180,10 +180,11 @@ python3 scripts/build-sitemap.py   # sitemap.xml
   page as changed, update its `dateModified` and its visible "Updated" date together; the check
   fails if they disagree.
 - **Markdown copies.** Each content and legal page has `page.md` beside it, made from its
-  `<main>`, linked with `<link rel="alternate" type="text/markdown">`. A request for a page with
-  `Accept: text/markdown` gets the copy (the home page gets `llms-full.txt`), and HTML pages send
-  `Vary: Accept`. The copies are served with `X-Robots-Tag: noindex`, so search engines rank the
-  HTML pages, not the copies.
+  `<main>`, linked with `<link rel="alternate" type="text/markdown">` (the home page links
+  `llms.txt` and `llms-full.txt`). The copies are served as `text/markdown` with
+  `X-Robots-Tag: noindex`, so search engines rank the HTML pages, not the copies. There is no
+  `Accept: text/markdown` negotiation: Vercel serves a static file before `vercel.json` rewrites
+  run, so it would need Routing Middleware on every request.
 
 ## Asset stamps
 

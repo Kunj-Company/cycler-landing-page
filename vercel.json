@@ -109,24 +109,6 @@
           "value": "public, max-age=3600, stale-while-revalidate=86400"
         }
       ]
-    },
-    {
-      "source": "/:page(about|compare|plan-a-cycling-loop|offline-cycling|cycling-app-india|where-cycler-works|privacy|terms).html",
-      "headers": [
-        {
-          "key": "Vary",
-          "value": "Accept"
-        }
-      ]
-    },
-    {
-      "source": "/",
-      "headers": [
-        {
-          "key": "Vary",
-          "value": "Accept"
-        }
-      ]
     }
   ],
   "redirects": [
@@ -150,30 +132,6 @@
       "source": "/:page(about|compare|plan-a-cycling-loop|offline-cycling|cycling-app-india|where-cycler-works|privacy|terms)/",
       "destination": "/:page.html",
       "permanent": true
-    }
-  ],
-  "rewrites": [
-    {
-      "source": "/:page(about|compare|plan-a-cycling-loop|offline-cycling|cycling-app-india|where-cycler-works|privacy|terms).html",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "(.*)text/markdown(.*)"
-        }
-      ],
-      "destination": "/:page.md"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "header",
-          "key": "accept",
-          "value": "(.*)text/markdown(.*)"
-        }
-      ],
-      "destination": "/llms-full.txt"
     }
   ]
 }

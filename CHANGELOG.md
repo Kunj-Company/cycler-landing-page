@@ -10,8 +10,7 @@ Notable changes to the Cycler landing page. Versions use the `0.1.N` format.
   CI checks it, and fails if a visible "Updated" date disagrees with `dateModified`.
 - Markdown copies of every content and legal page (`page.md`), written by
   `scripts/build-markdown.py` and checked in CI. Pages link them with
-  `rel="alternate" type="text/markdown"`; `Accept: text/markdown` requests get them (the home page
-  gets `llms-full.txt`); they are `noindex`.
+  `rel="alternate" type="text/markdown"` and they are served `noindex`.
 - `Article` JSON-LD on the five guide and country pages; visible breadcrumbs matching the
   `BreadcrumbList` on content and legal pages; a 192 px icon on every page; `WebSite`
   `alternateName`s.

@@ -6,8 +6,8 @@
 
 Each page.html gets page.md next to it, made from the page's <main> (the table of contents and
 the breadcrumb are left out), with links made absolute. The page links its copy with
-<link rel="alternate" type="text/markdown">, and vercel.json serves the copy to clients that ask
-for Accept: text/markdown. The copies carry X-Robots-Tag: noindex, so search engines keep
+<link rel="alternate" type="text/markdown">, and vercel.json serves it as text/markdown.
+The copies carry X-Robots-Tag: noindex, so search engines keep
 ranking the HTML pages. The home page's Markdown version is llms-full.txt, written by hand.
 """
 import html

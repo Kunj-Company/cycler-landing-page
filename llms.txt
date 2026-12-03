@@ -22,7 +22,7 @@ The website keeps cookie-free visit counts on Cloudflare: page, referring site, 
 
 ## Links
 
-Every page also has a Markdown copy at the same address ending in `.md` (for example https://cycler.kunj.company/cycling-app-india.md), and the server returns it to clients that send `Accept: text/markdown`.
+Every page also has a Markdown copy at the same address ending in `.md` (for example https://cycler.kunj.company/cycling-app-india.md), linked from the page with `rel="alternate" type="text/markdown"`.
 
 
 - [Full plain-text version of this site, with every feature and FAQ](https://cycler.kunj.company/llms-full.txt)
