@@ -30,7 +30,7 @@ This is the long version of https://cycler.kunj.company/llms.txt: the whole webs
 - Licence: MIT, open source at https://github.com/Kunj-Company/cycler.
 - Account: none. Rides stay on the phone.
 - Get it: APK from https://github.com/Kunj-Company/cycler/releases (latest: 0.1.13). Google Play: closed testing; beta sign-up at https://tally.so/r/OQGl0A.
-- Developer: Abhiram N J (https://abhiramnj.com). Publisher: Kunj Company (https://kunj.company). Contact: hellokunjcompany@gmail.com.
+- Developer: Abhiram N J (https://abhiramnj.com; GitHub https://github.com/twilighty-abhi). Publisher: Kunj Company (https://kunj.company). Contact: hellokunjcompany@gmail.com.
 
 ## All features
 
@@ -131,13 +131,21 @@ Cycler is free, with no ads and nothing to unlock, and it is built in spare time
 
 Your rides, routes, photos, notes and health data stay on your phone. The app makes five kinds of request for maps, weather, route planning, place search and traffic signals, and once a week it sends an anonymous usage summary to a server Cycler runs. There is no account and there are no ads. Each request is listed in the privacy section on this page.
 
+### How is Cycler different from Strava or Komoot?
+
+Strava and Komoot are built around an account: your rides are kept on their servers, there is a social feed, and some features sit behind a paid plan. Cycler has no account, keeps every ride on your phone, has no paid plan and is open source. It has no social feed; you share a ride as a card or a flyover video instead, and you can export any ride as FIT, TCX or GPX to upload it elsewhere. A side-by-side table is at https://cycler.kunj.company/compare.html.
+
 ### Does Cycler track me?
 
-Not in the sense of following you. Once a week Cycler sends an anonymous summary of the previous week to a server it runs. It holds a random stats ID made on your phone, the app version, the week, the days you opened the app, rides started, finished and discarded, total distance, and how many times each feature was used. A second report has no ID and cannot be linked to the first. It gives the general area where rides started and ended, as a grid cell of about 10 km, with the number of rides and km per cell. Cycler never sends your exact location, routes or GPS tracks, place names or search text, ride names, notes or photos, speed, heart rate or Health Connect data, Android or advertising ID, device model, exact times or IP address. It is on by default. You can turn it off anytime in Settings, Privacy, and then nothing is counted or sent.
+No, not in the sense of following you. Once a week Cycler sends an anonymous summary of the previous week to a server it runs. It holds a random stats ID made on your phone, the app version, the week, the days you opened the app, rides started, finished and discarded, total distance, and how many times each feature was used. A second report has no ID and cannot be linked to the first. It gives the general area where rides started and ended, as a grid cell of about 10 km, with the number of rides and km per cell. Cycler never sends your exact location, routes or GPS tracks, place names or search text, ride names, notes or photos, speed, heart rate or Health Connect data, Android or advertising ID, device model, exact times or IP address. It is on by default. You can turn it off anytime in Settings, Privacy, and then nothing is counted or sent.
 
 ## Pages
 
 - Home: https://cycler.kunj.company/
+- About (who makes Cycler, why, how it is paid for): https://cycler.kunj.company/about.html
+- Cycler vs Strava, Komoot and OsmAnd: https://cycler.kunj.company/compare.html
+- How to plan a cycling loop (guide): https://cycler.kunj.company/plan-a-cycling-loop.html
+- Riding offline with Cycler (what works without signal): https://cycler.kunj.company/offline-cycling.html
 - Privacy policy: https://cycler.kunj.company/privacy.html (app stats: #stats, website visit counts: #webstats)
 - Terms of service: https://cycler.kunj.company/terms.html
 - Donate: https://cycler.kunj.company/#donate
