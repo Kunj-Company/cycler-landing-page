@@ -11,7 +11,7 @@ By [Abhiram N J](https://cycler.kunj.company/about.html#who). Updated 3 December
 
 ## What Cycler is
 
-Cycler is a free, open-source cycling app for Android. It records rides with the screen off, plans A-to-B routes and round-trip loops, guides you along a route turn by turn, and keeps every ride on your phone. There is no account and there are no ads. It is made by Abhiram N J and published by Kunj Company under the MIT licence.
+Cycler is a free, open-source cycling app for Android. It records rides with the screen off, plans A-to-B routes and round-trip loops, guides you along a route turn by turn, and keeps every ride on your phone. There is no account and there are no ads. It is made by Abhiram N J and published by [Kunj Company](https://www.kunj.company/) under the MIT licence.
 
 ## Why it exists
 
@@ -35,7 +35,7 @@ That idea shapes everything else. Map tiles, weather, route planning, place sear
 
 **Abhiram N J** designs and develops Cycler. Developer and creator. Work and writing are at [abhiramnj.com](https://abhiramnj.com), with code on [GitHub](https://github.com/twilighty-abhi), plus [LinkedIn](https://www.linkedin.com/in/abhiram-n-j) and [X](https://x.com/TwilightyAbhi).
 
-**Kunj Company** publishes Cycler and is responsible for the app and this website. Write to [hellokunjcompany@gmail.com](mailto:hellokunjcompany@gmail.com).
+**[Kunj Company](https://www.kunj.company/)** publishes Cycler and is responsible for the app and this website. Write to [hellokunjcompany@gmail.com](mailto:hellokunjcompany@gmail.com). Kunj Company also makes LMusic and Yuyu; see [all products at kunj.company](https://www.kunj.company/products/).
 
 ## Where Cycler is today
 

@@ -54,7 +54,9 @@ What is in place:
   `SoftwareApplication`/`MobileApplication` (version, free offer, licence, Android requirement,
   APK file type, features, screenshots, keywords, `dateModified`), an `FAQPage` that mirrors the
   visible FAQ exactly, and a `HowTo` for installing. Privacy and terms: `WebPage` with a
-  `BreadcrumbList`. All `@id`s are absolute URLs.
+  `BreadcrumbList`. All `@id`s are absolute URLs. The `Organization` is the studio's own entity,
+  `https://www.kunj.company/#organization`, shared with the other Kunj Company sites; keep that
+  `@id` and link Kunj Company at `https://www.kunj.company/`.
 - **Answer engines (AEO).** The FAQ opens with "What is Cycler?" and "How do I install Cycler?",
   each answered in its first sentence. All content is plain HTML in the markup, not injected by
   script.

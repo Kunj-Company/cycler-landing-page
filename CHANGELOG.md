@@ -2,6 +2,16 @@
 
 Notable changes to the Cycler landing page. Versions use the `0.1.N` format.
 
+## 0.1.12
+
+### Changed
+- The publisher is now the Kunj Company studio entity: the `Organization` JSON-LD `@id` is
+  `https://www.kunj.company/#organization` (was `https://cycler.kunj.company/#org`), with the
+  studio's URL and logo, and every `publisher`/`worksFor` points at it. Page-level publishers
+  carry its name and URL inline.
+- Footer, About page, `llms.txt` and `llms-full.txt` link Kunj Company at
+  `https://www.kunj.company/`. The About page also links the studio's other products.
+
 ## 0.1.11
 
 ### Added

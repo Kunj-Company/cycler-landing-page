@@ -2,7 +2,7 @@
 
 > Cycler is a free, open-source cycling app for Android. It records rides with the screen off, plans routes and loops, and keeps every ride on the phone. There is no account and there are no ads. Rides stay on the phone. Anonymous usage stats are sent once a week and can be turned off in Settings. Licence: MIT. Requires Android 8.0 or later. Current version: 0.1.13.
 
-Cycler is available now as an APK on GitHub Releases and is in closed testing on Google Play (sign up for the beta at https://tally.so/r/OQGl0A), with a public listing coming soon. There is no iPhone version yet, because publishing one needs a paid Apple developer licence; if enough donations come in to cover it, an iPhone version will follow soon after. Today Cycler is Android only. Cycler is free and can be supported at https://buymeacoffee.com/abhiramnj. It is developed in Kerala, India, by [Abhiram N J](https://abhiramnj.com) and published by [Kunj Company](https://kunj.company).
+Cycler is available now as an APK on GitHub Releases and is in closed testing on Google Play (sign up for the beta at https://tally.so/r/OQGl0A), with a public listing coming soon. There is no iPhone version yet, because publishing one needs a paid Apple developer licence; if enough donations come in to cover it, an iPhone version will follow soon after. Today Cycler is Android only. Cycler is free and can be supported at https://buymeacoffee.com/abhiramnj. It is developed in Kerala, India, by [Abhiram N J](https://abhiramnj.com) and published by [Kunj Company](https://www.kunj.company/).
 
 ## What it does
 
@@ -30,7 +30,7 @@ This is the long version of https://cycler.kunj.company/llms.txt: the whole webs
 - Licence: MIT, open source at https://github.com/Kunj-Company/cycler.
 - Account: none. Rides stay on the phone.
 - Get it: APK from https://github.com/Kunj-Company/cycler/releases (latest: 0.1.13). Google Play: closed testing; beta sign-up at https://tally.so/r/OQGl0A.
-- Developer: Abhiram N J (https://abhiramnj.com; GitHub https://github.com/twilighty-abhi). Publisher: Kunj Company (https://kunj.company), Kerala, India. Contact: hellokunjcompany@gmail.com.
+- Developer: Abhiram N J (https://abhiramnj.com; GitHub https://github.com/twilighty-abhi). Publisher: Kunj Company (https://www.kunj.company/), Kerala, India. Contact: hellokunjcompany@gmail.com.
 
 ## All features
 
